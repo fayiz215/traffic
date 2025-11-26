@@ -1,0 +1,124 @@
+/* ====== GLOBAL ====== */
+body {
+  background: linear-gradient(135deg, #acccff, #c2e9fb);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* ====== KONTAINER ====== */
+.kontainer {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 310px;
+}
+
+h2 {
+  color: #333;
+  margin-top: 0;
+}
+
+
+.lampu-traffic {
+  background: #222;
+  padding: 55px 40px;
+  width: 120px;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin: 0 auto 2rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* ====== LAMPU ====== */
+.lampu {
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  opacity: 0.4;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+  transition: opacity 0.4s ease, box-shadow 0.4s ease, transform 0.3s ease;
+}
+
+/* Warna dasar lampu */
+.lampu.merah {
+  background: red;
+  box-shadow: 100 100 100px red;
+}
+
+.lampu.kuning {
+  background: yellow;
+  box-shadow: 100 100 100px yellow;
+}
+
+
+
+.lampu.hijau {
+  background: limegreen;
+  box-shadow: 100 100 100px lime;
+}
+
+
+
+.lampu.nyala {
+  opacity: 1;
+  box-shadow: 0 0 30px currentColor;
+  animation: berkedip 0.5s ease-in-out;
+}
+
+
+@keyframes berkedip {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+
+.kontrol {
+  margin-top: -15px;
+  gap: 10px;
+}
+
+
+.tombol {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 5px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  
+}
+
+
+
+.tombol:hover {
+  background: #004896;
+  transform: scale(1.05);
+}
+
+.manual {
+  background: #28a745;
+  margin-top: 15px;
+}
+
+.manual:hover {
+  background: #19672b;
+}
+
+/* ====== STATUS ====== */
+#status {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
